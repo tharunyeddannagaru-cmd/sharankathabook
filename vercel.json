@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "regions": ["bom1"],
+  "functions": {
+    "src/app/api/assignments/complete/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/uploads/completion-photo/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/reports/export/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/webhooks/whatsapp/route.ts": {
+      "maxDuration": 15
+    }
+  }
+}

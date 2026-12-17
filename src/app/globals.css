@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-maroon-950: #36050b;
+  --color-maroon-900: #4a0810;
+  --color-maroon-800: #5c0a14;
+  --color-maroon-700: #6b0f1a;
+  --color-maroon-600: #821725;
+  --color-maroon-100: #f8e9eb;
+
+  --color-gold-700: #8f6823;
+  --color-gold-600: #b38332;
+  --color-gold-500: #c69749;
+  --color-gold-400: #d9b468;
+  --color-gold-200: #e8d5a7;
+  --color-gold-100: #f5ebd4;
+
+  --color-ivory-50: #fdfbf7;
+  --color-ivory-100: #faf6f0;
+  --color-ivory-200: #f3ebe0;
+  --color-ivory-300: #e7dac8;
+
+  --color-charcoal-900: #231f20;
+  --color-charcoal-700: #453f40;
+  --color-charcoal-500: #6e6567;
+
+  --font-display: Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  --skb-maroon: #6b0f1a;
+  --skb-maroon-deep: #4a0810;
+  --skb-gold: #c69749;
+  --skb-champagne: #e8d5a7;
+  --skb-ivory: #faf6f0;
+  --skb-cream: #f3ebe0;
+  --skb-charcoal: #231f20;
+}
+
+html,
+body {
+  background-color: var(--skb-ivory);
+  color: var(--skb-charcoal);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.skb-gold-border {
+  border-color: rgba(198, 151, 73, 0.45);
+}
+
+.skb-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(198, 151, 73, 0.35);
+  box-shadow: 0 4px 20px -4px rgba(74, 8, 16, 0.08);
+}
+
+.skb-royal-gradient {
+  background: linear-gradient(145deg, #4a0810 0%, #6b0f1a 55%, #5c0a14 100%);
+}
+
+.skb-gold-gradient {
+  background: linear-gradient(135deg, #b38332 0%, #d9b468 50%, #c69749 100%);
+}
